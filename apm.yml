@@ -1,0 +1,12 @@
+name: pasha-hackathon-6.0
+version: 1.0.0
+description: APM project for pasha-hackathon-6.0
+author: UMMAN2005
+dependencies:
+  apm:
+  - affaan-m/everything-claude-code
+  - anthropics/skills
+  - obra/superpowers
+  mcp: []
+includes: auto
+scripts: {}
