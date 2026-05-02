@@ -1,7 +1,7 @@
 name: agents-template
 version: 1.0.0
 description: Golden template for quickly starting with AI agents
-author: UMMAN2005
+author: Umman Mammadov
 dependencies:
   apm:
   - affaan-m/everything-claude-code

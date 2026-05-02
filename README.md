@@ -70,10 +70,10 @@ This project relies on the following key packages:
 - `obra/superpowers`: Advanced utility skills and patterns.
 
 ---
-
 ## 📄 License
 
-This project is open-source. Please refer to the LICENSE file (if available) for terms.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
-*Maintained by UMMAN2005*
+*Maintained by Umman Mammadov*
+
