@@ -1,6 +1,6 @@
-name: pasha-hackathon-6.0
+name: agents-template
 version: 1.0.0
-description: APM project for pasha-hackathon-6.0
+description: Golden template for quickly starting with AI agents
 author: UMMAN2005
 dependencies:
   apm:

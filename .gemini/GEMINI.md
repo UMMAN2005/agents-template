@@ -1,8 +1,8 @@
-# Pasha Hackathon 6.0 - Agent Package Manager (APM) Project
+# Agents Template - Agent Package Manager (APM) Project
 
 ## Project Overview
 
-This project is a comprehensive **Agent Package Manager (APM)** workspace designed to manage, extend, and orchestrate AI agents, commands, and skills for Claude Code. It serves as a centralized repository for the "Everything Claude Code" (ECC) ecosystem, integrating various specialized agents and utility skills.
+This project is a comprehensive **Agent Package Manager (APM)** workspace designed to manage, extend, and orchestrate AI agents, commands, and skills for Claude Code. It serves as a golden template repository for quickly starting with AI agents in a new project.
 
 ### Key Technologies
 - **APM (Agent Package Manager):** Used for managing dependencies and workspace configuration.
